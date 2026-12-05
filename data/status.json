@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05T11:39:18Z",
+  "updated": "2026-12-05T20:07:28Z",
   "previews": {
-    "attempted": 17,
-    "images": 10,
-    "excerpts": 3,
-    "failed": 4,
+    "attempted": 31,
+    "images": 22,
+    "excerpts": 7,
+    "failed": 6,
     "remaining": 0
   },
   "feeds": {
     "Kagi Small Web": {
       "status": "ok",
       "items": 100,
-      "new": 94,
-      "last_success": "2026-12-05T11:39:18Z",
+      "new": 96,
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "Kagi Comics": {
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2026-12-05T11:39:18Z",
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -28,7 +28,7 @@
       "status": "ok",
       "items": 100,
       "new": 93,
-      "last_success": "2026-12-05T11:39:18Z",
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -71,23 +71,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2026-12-05T11:39:18Z",
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 88,
-      "last_success": "2026-12-05T11:39:18Z",
+      "new": 84,
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 10,
-      "new": 4,
-      "last_success": "2026-12-05T11:39:18Z",
+      "items": 9,
+      "new": 3,
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -95,15 +95,15 @@
       "status": "ok",
       "items": 20,
       "new": 15,
-      "last_success": "2026-12-05T11:39:18Z",
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
       "items": 5,
-      "new": 1,
-      "last_success": "2026-12-05T11:39:18Z",
+      "new": 3,
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -115,8 +115,8 @@
     "Tildes": {
       "status": "ok",
       "items": 50,
-      "new": 44,
-      "last_success": "2026-12-05T11:39:18Z",
+      "new": 46,
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -124,7 +124,7 @@
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2026-12-05T11:39:18Z",
+      "last_success": "2026-12-05T20:07:28Z",
       "stored": 6,
       "with_thumb": 6
     },
