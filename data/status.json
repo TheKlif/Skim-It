@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T02:10:25Z",
+  "updated": "2026-12-06T11:35:35Z",
   "previews": {
     "attempted": 20,
-    "images": 14,
-    "excerpts": 7,
-    "failed": 2,
+    "images": 12,
+    "excerpts": 5,
+    "failed": 4,
     "remaining": 0
   },
   "feeds": {
@@ -12,7 +12,7 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -20,7 +20,7 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 5
     },
@@ -28,7 +28,7 @@
       "status": "ok",
       "items": 100,
       "new": 92,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -71,23 +71,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 91,
-      "last_success": "2026-12-06T02:10:25Z",
+      "new": 92,
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 4
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 6,
-      "new": 1,
-      "last_success": "2026-12-06T02:10:25Z",
+      "items": 7,
+      "new": 3,
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -95,15 +95,15 @@
       "status": "ok",
       "items": 20,
       "new": 15,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
-      "items": 6,
+      "items": 5,
       "new": 1,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -116,7 +116,7 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -124,7 +124,7 @@
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2026-12-06T02:10:25Z",
+      "last_success": "2026-12-06T11:35:35Z",
       "stored": 6,
       "with_thumb": 6
     },
