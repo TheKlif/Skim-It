@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-06T20:07:34Z",
+  "updated": "2026-12-07T02:21:31Z",
   "previews": {
-    "attempted": 33,
-    "images": 13,
-    "excerpts": 10,
-    "failed": 12,
+    "attempted": 29,
+    "images": 15,
+    "excerpts": 8,
+    "failed": 7,
     "remaining": 0
   },
   "feeds": {
     "Kagi Small Web": {
       "status": "ok",
       "items": 100,
-      "new": 95,
-      "last_success": "2026-12-06T20:07:34Z",
+      "new": 94,
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "Kagi Comics": {
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 4
     },
     "Kagi Videos": {
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -71,23 +71,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 94,
-      "last_success": "2026-12-06T20:07:34Z",
+      "new": 98,
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
-      "with_thumb": 4
+      "with_thumb": 6
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 9,
+      "items": 11,
       "new": 5,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -95,15 +95,15 @@
       "status": "ok",
       "items": 20,
       "new": 15,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
       "items": 4,
-      "new": 1,
-      "last_success": "2026-12-06T20:07:34Z",
+      "new": 2,
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -115,16 +115,16 @@
     "Tildes": {
       "status": "ok",
       "items": 50,
-      "new": 45,
-      "last_success": "2026-12-06T20:07:34Z",
+      "new": 44,
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
-      "with_thumb": 4
+      "with_thumb": 3
     },
     "itch.io Featured": {
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2026-12-06T20:07:34Z",
+      "last_success": "2026-12-07T02:21:31Z",
       "stored": 6,
       "with_thumb": 6
     },
