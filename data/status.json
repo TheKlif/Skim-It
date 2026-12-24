@@ -1,33 +1,32 @@
 {
-  "updated": "2026-12-24T01:14:55Z",
+  "updated": "2026-12-24T09:58:09Z",
   "previews": {
-    "attempted": 19,
-    "images": 9,
-    "excerpts": 2,
-    "failed": 6,
+    "attempted": 29,
+    "images": 10,
+    "excerpts": 10,
+    "failed": 10,
     "remaining": 0
   },
   "feeds": {
     "Kagi Small Web": {
       "status": "ok",
       "items": 100,
-      "new": 94,
-      "last_success": "2026-12-24T01:14:55Z",
+      "new": 89,
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 4
     },
     "Kagi Comics": {
       "status": "ok",
       "items": 100,
-      "new": 94,
-      "last_success": "2026-12-24T01:14:55Z",
+      "new": 93,
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "Kagi Videos": {
-      "status": "ok",
-      "items": 100,
-      "new": 92,
+      "status": "failed",
+      "error": "no entries parsed",
       "last_success": "2026-12-24T01:14:55Z",
       "stored": 6,
       "with_thumb": 6
@@ -71,23 +70,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2026-12-24T01:14:55Z",
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 92,
-      "last_success": "2026-12-24T01:14:55Z",
+      "new": 82,
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
-      "with_thumb": 6
+      "with_thumb": 5
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 11,
-      "new": 5,
-      "last_success": "2026-12-24T01:14:55Z",
+      "items": 13,
+      "new": 7,
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -95,15 +94,15 @@
       "status": "ok",
       "items": 20,
       "new": 14,
-      "last_success": "2026-12-24T01:14:55Z",
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
-      "items": 8,
-      "new": 2,
-      "last_success": "2026-12-24T01:14:55Z",
+      "items": 13,
+      "new": 7,
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -116,7 +115,7 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2026-12-24T01:14:55Z",
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -124,7 +123,7 @@
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2026-12-24T01:14:55Z",
+      "last_success": "2026-12-24T09:58:09Z",
       "stored": 6,
       "with_thumb": 6
     },
