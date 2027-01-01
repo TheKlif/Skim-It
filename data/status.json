@@ -1,18 +1,18 @@
 {
-  "updated": "2027-01-01T14:50:44Z",
+  "updated": "2027-01-01T21:38:00Z",
   "previews": {
-    "attempted": 31,
-    "images": 15,
-    "excerpts": 10,
-    "failed": 6,
+    "attempted": 36,
+    "images": 17,
+    "excerpts": 12,
+    "failed": 10,
     "remaining": 0
   },
   "feeds": {
     "Kagi Small Web": {
       "status": "ok",
       "items": 100,
-      "new": 97,
-      "last_success": "2027-01-01T14:50:44Z",
+      "new": 94,
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 4
     },
@@ -20,9 +20,9 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-01T14:50:44Z",
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "Kagi Videos": {
       "status": "failed",
@@ -70,23 +70,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2027-01-01T14:50:44Z",
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 99,
-      "last_success": "2027-01-01T14:50:44Z",
+      "new": 92,
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
-      "with_thumb": 6
+      "with_thumb": 3
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 14,
-      "new": 8,
-      "last_success": "2027-01-01T14:50:44Z",
+      "items": 12,
+      "new": 6,
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -94,15 +94,15 @@
       "status": "ok",
       "items": 20,
       "new": 14,
-      "last_success": "2027-01-01T14:50:44Z",
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
-      "items": 11,
-      "new": 5,
-      "last_success": "2027-01-01T14:50:44Z",
+      "items": 6,
+      "new": 4,
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -115,15 +115,15 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2027-01-01T14:50:44Z",
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
-      "with_thumb": 4
+      "with_thumb": 5
     },
     "itch.io Featured": {
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2027-01-01T14:50:44Z",
+      "last_success": "2027-01-01T21:38:00Z",
       "stored": 6,
       "with_thumb": 6
     },
