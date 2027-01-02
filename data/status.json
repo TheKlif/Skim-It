@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-02T13:17:01Z",
+  "updated": "2027-01-02T19:54:50Z",
   "previews": {
-    "attempted": 28,
-    "images": 15,
-    "excerpts": 12,
-    "failed": 6,
+    "attempted": 29,
+    "images": 12,
+    "excerpts": 8,
+    "failed": 8,
     "remaining": 0
   },
   "feeds": {
@@ -12,23 +12,23 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
-      "with_thumb": 3
+      "with_thumb": 4
     },
     "Kagi Comics": {
       "status": "ok",
       "items": 100,
-      "new": 94,
-      "last_success": "2027-01-02T13:17:01Z",
+      "new": 95,
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "Kagi Videos": {
       "status": "ok",
       "items": 100,
       "new": 92,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -70,16 +70,16 @@
     "Bear Blog Discover (newest)": {
       "status": "ok",
       "items": 20,
-      "new": 18,
-      "last_success": "2027-01-02T13:17:01Z",
+      "new": 20,
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 88,
-      "last_success": "2027-01-02T13:17:01Z",
+      "new": 95,
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 4
     },
@@ -87,7 +87,7 @@
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -95,15 +95,15 @@
       "status": "ok",
       "items": 20,
       "new": 14,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
-      "items": 5,
-      "new": 0,
-      "last_success": "2027-01-02T13:17:01Z",
+      "items": 4,
+      "new": 3,
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -116,15 +116,15 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
-      "with_thumb": 6
+      "with_thumb": 5
     },
     "itch.io Featured": {
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2027-01-02T13:17:01Z",
+      "last_success": "2027-01-02T19:54:50Z",
       "stored": 6,
       "with_thumb": 6
     },
