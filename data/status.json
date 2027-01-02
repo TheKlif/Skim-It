@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T21:38:00Z",
+  "updated": "2027-01-02T05:29:47Z",
   "previews": {
-    "attempted": 36,
-    "images": 17,
-    "excerpts": 12,
-    "failed": 10,
+    "attempted": 24,
+    "images": 14,
+    "excerpts": 8,
+    "failed": 6,
     "remaining": 0
   },
   "feeds": {
@@ -12,7 +12,7 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 4
     },
@@ -20,7 +20,7 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -70,23 +70,23 @@
       "status": "ok",
       "items": 20,
       "new": 20,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 92,
-      "last_success": "2027-01-01T21:38:00Z",
+      "new": 95,
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
-      "with_thumb": 3
+      "with_thumb": 6
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 12,
-      "new": 6,
-      "last_success": "2027-01-01T21:38:00Z",
+      "items": 13,
+      "new": 7,
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -94,15 +94,15 @@
       "status": "ok",
       "items": 20,
       "new": 14,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
-      "items": 6,
-      "new": 4,
-      "last_success": "2027-01-01T21:38:00Z",
+      "items": 5,
+      "new": 1,
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -115,15 +115,15 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
-      "with_thumb": 5
+      "with_thumb": 6
     },
     "itch.io Featured": {
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2027-01-01T21:38:00Z",
+      "last_success": "2027-01-02T05:29:47Z",
       "stored": 6,
       "with_thumb": 6
     },
