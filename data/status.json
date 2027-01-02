@@ -1,9 +1,9 @@
 {
-  "updated": "2027-01-02T05:29:47Z",
+  "updated": "2027-01-02T13:17:01Z",
   "previews": {
-    "attempted": 24,
-    "images": 14,
-    "excerpts": 8,
+    "attempted": 28,
+    "images": 15,
+    "excerpts": 12,
     "failed": 6,
     "remaining": 0
   },
@@ -12,22 +12,23 @@
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-02T05:29:47Z",
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
-      "with_thumb": 4
+      "with_thumb": 3
     },
     "Kagi Comics": {
       "status": "ok",
       "items": 100,
       "new": 94,
-      "last_success": "2027-01-02T05:29:47Z",
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
-      "with_thumb": 6
+      "with_thumb": 5
     },
     "Kagi Videos": {
-      "status": "failed",
-      "error": "no entries parsed",
-      "last_success": "2027-01-01T05:59:13Z",
+      "status": "ok",
+      "items": 100,
+      "new": 92,
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -69,24 +70,24 @@
     "Bear Blog Discover (newest)": {
       "status": "ok",
       "items": 20,
-      "new": 20,
-      "last_success": "2027-01-02T05:29:47Z",
+      "new": 18,
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 6
     },
     "Bubbles": {
       "status": "ok",
       "items": 100,
-      "new": 95,
-      "last_success": "2027-01-02T05:29:47Z",
+      "new": 88,
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
-      "with_thumb": 6
+      "with_thumb": 4
     },
     "MetaFilter": {
       "status": "ok",
-      "items": 13,
-      "new": 7,
-      "last_success": "2027-01-02T05:29:47Z",
+      "items": 10,
+      "new": 4,
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -94,15 +95,15 @@
       "status": "ok",
       "items": 20,
       "new": 14,
-      "last_success": "2027-01-02T05:29:47Z",
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 0
     },
     "Ask MetaFilter": {
       "status": "ok",
       "items": 5,
-      "new": 1,
-      "last_success": "2027-01-02T05:29:47Z",
+      "new": 0,
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 0
     },
@@ -115,7 +116,7 @@
       "status": "ok",
       "items": 50,
       "new": 44,
-      "last_success": "2027-01-02T05:29:47Z",
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 6
     },
@@ -123,7 +124,7 @@
       "status": "ok",
       "items": 10,
       "new": 4,
-      "last_success": "2027-01-02T05:29:47Z",
+      "last_success": "2027-01-02T13:17:01Z",
       "stored": 6,
       "with_thumb": 6
     },
